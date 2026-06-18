@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Physics Test Result</title>
+
+
+<link rel="stylesheet" href="style.css">
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.31/jspdf.plugin.autotable.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+
+</head>
+
+
+
+<body>
+
+
+<div class="container">
+
+
+
+<div id="printArea">
+
+
+
+<div class="pdfHeader">
+
+
+<h1>
+Physics Test Result
+</h1>
+
+
+<h2 id="pdfClass">
+
+</h2>
+
+
+
+</div>
+
+
+
+
+
+
+<select id="classSelect" onchange="loadClass()">
+
+
+
+<option value="">
+Select Class
+</option>
+
+
+<option>
+9th Boys
+</option>
+
+<option>
+9th Girls
+</option>
+
+<option>
+10th Boys
+</option>
+
+<option>
+10th Girls
+</option>
+
+
+
+</select>
+
+
+
+
+
+
+<div id="area" style="display:none">
+
+
+
+<div class="buttons">
+
+
+<button onclick="addTest()">
+Add Test
+</button>
+
+
+<button onclick="addStudent()">
+Add Student
+</button>
+
+
+<button onclick="saveData()">
+Save
+</button>
+
+
+<button onclick="downloadPDF()">
+PDF
+</button>
+
+
+<button onclick="downloadPNG()">
+PNG
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<table id="resultTable">
+
+
+<thead>
+
+<tr id="head">
+
+
+<th>
+Student Name
+</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+<tbody id="body">
+
+
+</tbody>
+
+
+</table>
+
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+
+<footer>
+
+Developer: Muhammad Junaid Latif
+
+</footer>
+
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+
+</html>

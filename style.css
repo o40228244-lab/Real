@@ -1,0 +1,341 @@
+body{
+
+  font-family:Arial, sans-serif;
+  
+  background:#eef3ff;
+  
+  padding:20px;
+  
+  margin:0;
+  
+  }
+  
+  
+  
+  .container{
+  
+  max-width:1100px;
+  
+  margin:auto;
+  
+  background:white;
+  
+  padding:25px;
+  
+  border-radius:18px;
+  
+  box-shadow:0 0 20px #aaa;
+  
+  animation:open .6s ease;
+  
+  }
+  
+  
+  
+  
+  
+  @keyframes open{
+  
+  from{
+  
+  opacity:0;
+  
+  transform:translateY(20px);
+  
+  }
+  
+  
+  to{
+  
+  opacity:1;
+  
+  transform:translateY(0);
+  
+  }
+  
+  }
+  
+  
+  
+  
+  
+  #printArea{
+  
+  background:white;
+  
+  padding:20px;
+  
+  }
+  
+  
+  
+  
+  
+  .pdfHeader{
+  
+  text-align:center;
+  
+  margin-bottom:35px;
+  
+  animation:title .7s ease;
+  
+  }
+  
+  
+  
+  
+  @keyframes title{
+  
+  
+  from{
+  
+  opacity:0;
+  
+  transform:scale(.8);
+  
+  }
+  
+  
+  to{
+  
+  opacity:1;
+  
+  transform:scale(1);
+  
+  }
+  
+  
+  }
+  
+  
+  
+  
+  .pdfHeader h1{
+  
+  margin:0;
+  
+  font-size:32px;
+  
+  color:#2878f0;
+  
+  width:100%;
+  
+  }
+  
+  
+  
+  
+  
+  .pdfHeader h2{
+  
+  margin-top:100px;
+  
+  font-size:22px;
+  
+  color:#555;
+  
+  }
+  
+  
+  
+  
+  
+  select{
+  
+  width:100%;
+  
+  padding:12px;
+  
+  font-size:16px;
+  
+  border-radius:8px;
+  
+  border:1px solid #ccc;
+  
+  margin-bottom:20px;
+  
+  }
+  
+  
+  
+  
+  .buttons{
+  
+  display:flex;
+  
+  gap:10px;
+  
+  margin-bottom:30px;
+  
+  }
+  
+  
+  
+  
+  button{
+  
+  flex:1;
+  
+  padding:12px;
+  
+  border:0;
+  
+  border-radius:8px;
+  
+  background:#2878f0;
+  
+  color:white;
+  
+  cursor:pointer;
+  
+  font-size:15px;
+  
+  transition:.3s;
+  
+  }
+  
+  
+  
+  button:hover{
+  
+  transform:translateY(-3px);
+  
+  background:#125ac0;
+  
+  }
+  
+  
+  
+  
+  
+  table{
+  
+  width:100%;
+  
+  border-collapse:collapse;
+  
+  margin-top:20px;
+  
+  font-size:15px;
+  
+  }
+  
+  
+  
+  
+  th{
+  
+  background:#2980b9;
+  
+  color:white;
+  
+  padding:12px;
+  
+  }
+  
+  
+  
+  
+  
+  td{
+  
+  border:1px solid #ccc;
+  
+  padding:10px;
+  
+  text-align:center;
+  
+  }
+  
+  
+  
+  
+  input{
+  
+  width:60px;
+  
+  padding:7px;
+  
+  text-align:center;
+  
+  }
+  
+  
+  
+  
+  
+  .absent{
+  
+  color:red;
+  
+  font-weight:bold;
+  
+  }
+  
+  
+  
+  
+  
+  .delete{
+  
+  background:red;
+  
+  }
+  
+  
+  
+  
+  
+  footer{
+  
+  text-align:center;
+  
+  margin-top:40px;
+  
+  font-size:14px;
+  
+  color:#555;
+  
+  }
+  
+  
+  
+  
+  
+  @media(max-width:700px){
+  
+  
+  .buttons{
+  
+  display:block;
+  
+  }
+  
+  
+  button{
+  
+  width:100%;
+  
+  margin-top:10px;
+  
+  }
+  
+  
+  
+  table{
+  
+  font-size:12px;
+  
+  }
+  
+  
+  
+  input{
+  
+  width:45px;
+  
+  }
+  
+  
+  
+  }
